@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-googleplay"
   spec.version = Crawlora::Googleplay::VERSION
   spec.summary = "Google Play API client for Crawlora (11 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Google Play API. Covers app search, details, reviews, ratings, permissions, data safety, charts, similar apps, and developers across 11 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Google Play API. Access app search, details, reviews, ratings, permissions, data safety, charts, similar apps, and developers. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

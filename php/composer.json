@@ -1,6 +1,6 @@
 {
   "name": "crawlora/googleplay",
-  "description": "Crawlora Google Play API client with 11 endpoints for app search, details, reviews, ratings, permissions, data safety, charts, similar apps, and developers",
+  "description": "PHP client for Crawlora's hosted Google Play API. Access app search, details, reviews, ratings, permissions, data safety, charts, similar apps, and developers.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -46,6 +46,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=googleplay-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-googleplay",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=googleplay-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-googleplay/blob/main/php/README.md"
   }
 }
